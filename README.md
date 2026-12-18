@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="Enrique Rodrigues Martel — Senior Data & AI Engineer | Neo4j Certified Professional | Founder @ RAEVAN" width="100%" />
+<img src="./assets/hero-banner.svg?v=2" alt="Enrique Rodrigues Martel — Senior Data & AI Engineer | Neo4j Certified Professional | Founder @ RAEVAN" width="100%" />
 
 <br />
 
@@ -22,7 +22,7 @@ Minha trajetória combina **Engenharia de Dados Corporativa em Larga Escala** �
 
 <div align="center">
   <a href="https://graphacademy.neo4j.com/c/12f017cd-fe07-46b6-a967-66e8eee8a8cf/">
-    <img src="./assets/credentials-and-telemetry.svg" alt="Certificações Verificadas e Telemetria GitHub" width="100%" />
+    <img src="./assets/credentials-and-telemetry.svg?v=2" alt="Certificações Verificadas e Telemetria GitHub" width="100%" />
   </a>
 </div>
 
