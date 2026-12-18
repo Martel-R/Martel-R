@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="100%" role="img" aria-label="Core Engineering Verticals">
+  <defs>
+    <linearGradient id="cardDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+
+  <!-- Pillar 1: Data & Graph Engineering -->
+  <g transform="translate(0, 0)">
+    <rect x="0" y="0" width="386" height="250" rx="16" fill="url(#cardDark)" stroke="#018BFF" stroke-opacity="0.55" stroke-width="1.5" />
+    <rect x="24" y="24" width="150" height="26" rx="13" fill="#07223F" />
+    <text x="99" y="41" text-anchor="middle" fill="#38BDF8" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">
+      DATA &amp; GRAPH CORE
+    </text>
+    <text x="24" y="82" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="800">
+      Lakehouse, MDM &amp; Neo4j
+    </text>
+    <text x="24" y="110" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13">
+      Pipelines ETL/ELT resilientes e modelagem
+    </text>
+    <text x="24" y="130" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13">
+      corporativa orientada a governança e grafos:
+    </text>
+    <text x="24" y="162" fill="#7DD3FC" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">
+      • Apache Airflow 3 • PySpark • Delta Lake
+    </text>
+    <text x="24" y="184" fill="#7DD3FC" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">
+      • Google BigQuery • Informatica Cloud
+    </text>
+    <text x="24" y="206" fill="#7DD3FC" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">
+      • Neo4j 5 (Cypher, GDS, MDM &amp; Lineage)
+    </text>
+    <text x="24" y="228" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5">
+      • LGPD / DPO Governance &amp; Apache Superset
+    </text>
+  </g>
+
+  <!-- Pillar 2: Autonomous AI & GraphRAG -->
+  <g transform="translate(407, 0)">
+    <rect x="0" y="0" width="386" height="250" rx="16" fill="url(#cardDark)" stroke="#7C3AED" stroke-opacity="0.55" stroke-width="1.5" />
+    <rect x="24" y="24" width="166" height="26" rx="13" fill="#1E1038" />
+    <text x="107" y="41" text-anchor="middle" fill="#C4B5FD" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">
+      APPLIED AI &amp; AGENTS
+    </text>
+    <text x="24" y="82" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="800">
+      GraphRAG &amp; AI Systems
+    </text>
+    <text x="24" y="110" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13">
+      Sistemas inteligentes auditáveis integrados
+    </text>
+    <text x="24" y="130" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13">
+      a dados estruturados, voz e visão:
+    </text>
+    <text x="24" y="162" fill="#DDD6FE" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">
+      • Hybrid GraphRAG (Neo4j Vector + Cypher)
+    </text>
+    <text x="24" y="184" fill="#DDD6FE" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">
+      • LangChain • Multi-Agent Orchestration
+    </text>
+    <text x="24" y="206" fill="#DDD6FE" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">
+      • Text-to-SQL • Document Vision OCR
+    </text>
+    <text x="24" y="228" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5">
+      • FastAPI • CUDA Whisper ASR &amp; Local LLMs
+    </text>
+  </g>
+
+  <!-- Pillar 3: Multi-Platform SaaS & Smart IoT -->
+  <g transform="translate(814, 0)">
+    <rect x="0" y="0" width="386" height="250" rx="16" fill="url(#cardDark)" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5" />
+    <rect x="24" y="24" width="176" height="26" rx="13" fill="#06281E" />
+    <text x="112" y="41" text-anchor="middle" fill="#6EE7B7" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">
+      PRODUCT &amp; EDGE IOT
+    </text>
+    <text x="24" y="82" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="800">
+      SaaS, Mobile &amp; Smart Spaces
+    </text>
+    <text x="24" y="110" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13">
+      Engenharia vertical completa do banco de
+    </text>
+    <text x="24" y="130" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13">
+      dados ao hardware na borda (RAEVAN):
+    </text>
+    <text x="24" y="162" fill="#A7F3D0" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">
+      • Next.js 15 • TypeScript • Supabase
+    </text>
+    <text x="24" y="184" fill="#A7F3D0" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">
+      • Kotlin (Jetpack Compose) &amp; Swift (SwiftUI)
+    </text>
+    <text x="24" y="206" fill="#A7F3D0" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">
+      • C# .NET 8 WPF (PDV, TEF, Thermal Kiosk)
+    </text>
+    <text x="24" y="228" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5">
+      • Home Assistant • MQTT • Zigbee / Z-Wave
+    </text>
+  </g>
+</svg>
