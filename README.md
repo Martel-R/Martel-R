@@ -34,7 +34,7 @@ Minha trajetória combina **Engenharia de Dados Corporativa em Larga Escala** �
 
 Para demonstrar na prática a aplicação de **Bancos de Dados em Grafos (Neo4j 5, Cypher Avançado, Graph Data Science & Vector Indexes)** em cenários reais de **Seguros/Saúde, Governança de Dados e IA Generativa**, desenvolvi a arquitetura aberta de referência abaixo:
 
-### 🔷 [`Martel-R/projeto-neo4j` — Neo4j Graph Intelligence Platform](https://github.com/Martel-R/projeto-neo4j)
+### [`Martel-R/projeto-neo4j` — Neo4j Graph Intelligence Platform](https://github.com/Martel-R/projeto-neo4j)
 * **Master Data Management (MDM) & Entity Resolution:** Consolidação idempotente (`UNWIND $batch`, `CALL IN TRANSACTIONS`, constraints compostas e **GDS Weakly Connected Components**) unificando registros fragmentados entre CRM, ERP legado e canais digitais em `:GoldenCustomer`.
 * **Detecção Multi-Hop de Anéis de Fraude & Smurfing:** Uso de **Neo4j 5 Quantified Path Patterns**, `shortestPath` e **GDS PageRank** para identificar conluio circular via PII compartilhado e fracionamento de sinistros abaixo da alçada manual.
 * **Data Lineage & Governança LGPD (DPO):** Análise de *blast-radius* (`PostgreSQL -> Airflow 3 -> BigQuery -> Superset`) e detecção automática de fluxos de dados sensíveis não mascarados nas camadas `GOLD` e `BI_SERVING`.
